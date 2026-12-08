@@ -16,18 +16,18 @@ operacao = input("Opção: ")
 
 if operacao == "1":
     resultado = num1 + num2
-    print("O resultado da soma é:", resultado)
+    print(f"O resultado da soma é: {resultado:.2f}")
 elif operacao == "2":
     resultado = num1 - num2
-    print("O resultado da subtração é:", resultado)
+    print(f"O resultado da subtração é: {resultado:.2f}")
 elif operacao == "3":
     resultado = num1 * num2
-    print("O resultado da multiplicação é:", resultado)
+    print(f"O resultado da multiplicação é: {resultado:.2f}")
 elif operacao == "4":
     if num2 == 0:
         print("Não é possível dividir por zero.")
     else:
         resultado = num1 / num2
-        print("O resultado da divisão é:", resultado)
+        print(f"O resultado da divisão é: {resultado:.2f}")
 else:
     print("Operação inválida.")
